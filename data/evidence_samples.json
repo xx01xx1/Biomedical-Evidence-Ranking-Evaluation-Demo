@@ -1,0 +1,122 @@
+[
+  {
+    "evidence_id": "E001",
+    "title": "Microglial activation sustains neuropathic pain after nerve injury",
+    "text": "Peripheral nerve injury induces microglial activation in the spinal dorsal horn. Activated microglia release IL-1 beta and TNF alpha, which strengthen nociceptive signaling and contribute to maintenance of neuropathic pain.",
+    "keywords": ["neuropathic pain", "microglia", "nerve injury", "IL-1 beta", "TNF alpha", "dorsal horn"]
+  },
+  {
+    "evidence_id": "E002",
+    "title": "Inflammatory cytokines from glial cells amplify pain hypersensitivity",
+    "text": "Glial-derived inflammatory cytokines, including IL-6, IL-1 beta, and TNF alpha, increase excitability of spinal neurons. This cytokine signaling is frequently associated with chronic neuropathic pain states.",
+    "keywords": ["cytokines", "glia", "IL-6", "TNF alpha", "pain hypersensitivity", "spinal neurons"]
+  },
+  {
+    "evidence_id": "E003",
+    "title": "Lysosomal dysfunction alters autophagy in microglia during chronic pain",
+    "text": "Experimental models suggest that impaired lysosomal clearance and disrupted autophagy can shift microglia toward a pro-inflammatory phenotype. Restoring lysosomal function may be a candidate strategy for neuropathic pain modulation.",
+    "keywords": ["lysosomal dysfunction", "autophagy", "microglia", "chronic pain", "pro-inflammatory"]
+  },
+  {
+    "evidence_id": "E004",
+    "title": "CX3CL1 CX3CR1 signaling mediates neuron microglia communication",
+    "text": "Fractalkine signaling through CX3CL1 and CX3CR1 is a major pathway for neuron to microglia interaction. After nerve injury, this chemokine axis promotes microglial responses linked to central sensitization.",
+    "keywords": ["CX3CL1", "CX3CR1", "chemokine", "neuron microglia", "central sensitization"]
+  },
+  {
+    "evidence_id": "E005",
+    "title": "CCL2 and CCR2 contribute to spinal neuroimmune signaling",
+    "text": "The CCL2 CCR2 chemokine pathway recruits and activates immune and glial cells in pain models. Increased CCL2 signaling has been connected to central sensitization after peripheral nerve damage.",
+    "keywords": ["CCL2", "CCR2", "chemokine", "central sensitization", "peripheral nerve damage"]
+  },
+  {
+    "evidence_id": "E006",
+    "title": "NLRP3 inflammasome activation in microglia promotes pain behavior",
+    "text": "Activation of the NLRP3 inflammasome in microglia increases maturation of IL-1 beta and drives neuroinflammation. Inhibition of this pathway reduces mechanical allodynia in neuropathic pain models.",
+    "keywords": ["NLRP3", "inflammasome", "microglia", "IL-1 beta", "mechanical allodynia"]
+  },
+  {
+    "evidence_id": "E007",
+    "title": "TFEB regulation of lysosomal biogenesis is a candidate glial target",
+    "text": "TFEB controls lysosomal biogenesis and autophagy gene programs. Enhancing TFEB activity may improve cellular clearance mechanisms in glial cells and reduce inflammatory stress.",
+    "keywords": ["TFEB", "lysosomal biogenesis", "autophagy", "glial cells", "target discovery"]
+  },
+  {
+    "evidence_id": "E008",
+    "title": "P2X4 receptor signaling links injured neurons and spinal microglia",
+    "text": "P2X4 receptor upregulation in spinal microglia following peripheral nerve injury changes BDNF release and chloride homeostasis in dorsal horn neurons, supporting tactile allodynia.",
+    "keywords": ["P2X4", "microglia", "BDNF", "nerve injury", "allodynia", "dorsal horn"]
+  },
+  {
+    "evidence_id": "E009",
+    "title": "mTOR dependent autophagy pathways shape neuroinflammation",
+    "text": "mTOR signaling regulates autophagy and inflammatory responses in immune and glial cells. Pharmacologic modulation of mTOR can alter cytokine production and may influence neuropathic pain mechanisms.",
+    "keywords": ["mTOR", "autophagy", "neuroinflammation", "cytokines", "neuropathic pain"]
+  },
+  {
+    "evidence_id": "E010",
+    "title": "Astrocyte glutamate transport changes in persistent pain",
+    "text": "Astrocytes regulate extracellular glutamate through transporters such as GLT-1. Reduced glutamate uptake may increase excitatory transmission and support persistent pain, although this mechanism is less specific to microglia.",
+    "keywords": ["astrocyte", "glutamate", "GLT-1", "persistent pain", "excitatory transmission"]
+  },
+  {
+    "evidence_id": "E011",
+    "title": "TNF alpha blockade reduces neuroinflammatory pain signaling",
+    "text": "Blocking TNF alpha signaling can reduce inflammatory amplification in spinal pain pathways. Evidence from animal models supports TNF alpha as one mediator between activated glia and neuropathic pain behavior.",
+    "keywords": ["TNF alpha", "neuroinflammation", "activated glia", "neuropathic pain", "pain behavior"]
+  },
+  {
+    "evidence_id": "E012",
+    "title": "Cathepsin and lysosomal enzyme activity in neuroimmune regulation",
+    "text": "Lysosomal enzymes such as cathepsins regulate antigen processing, inflammasome activation, and cellular stress responses. Abnormal cathepsin activity may connect lysosomal dysfunction with glial inflammation.",
+    "keywords": ["cathepsin", "lysosomal enzyme", "inflammasome", "glial inflammation", "cellular stress"]
+  },
+  {
+    "evidence_id": "E013",
+    "title": "Voltage gated sodium channels are classic neuronal pain targets",
+    "text": "Nav1.7, Nav1.8, and related sodium channels influence excitability of nociceptive neurons. These targets are important in pain research but do not directly address lysosomal dysfunction or microglial cytokines.",
+    "keywords": ["Nav1.7", "Nav1.8", "sodium channel", "nociceptor", "pain target"]
+  },
+  {
+    "evidence_id": "E014",
+    "title": "BDNF from microglia contributes to central sensitization",
+    "text": "Microglial BDNF release after nerve injury can modify neuronal chloride gradients and enhance dorsal horn excitability. This neuron glia mechanism is a recognized contributor to central sensitization.",
+    "keywords": ["BDNF", "microglia", "central sensitization", "chloride gradient", "dorsal horn"]
+  },
+  {
+    "evidence_id": "E015",
+    "title": "Peripheral macrophages participate in inflammatory pain",
+    "text": "Macrophages infiltrate injured peripheral tissue and release inflammatory mediators that sensitize nociceptors. This evidence is related to pain but focuses on peripheral immune mechanisms rather than spinal microglia.",
+    "keywords": ["macrophage", "inflammatory pain", "nociceptor", "peripheral tissue", "immune mediators"]
+  },
+  {
+    "evidence_id": "E016",
+    "title": "IL-6 trans signaling increases spinal pain pathway excitability",
+    "text": "IL-6 trans signaling can increase spinal neuron excitability and interact with glial inflammatory states. Elevated IL-6 has been observed in several neuropathic pain models.",
+    "keywords": ["IL-6", "trans signaling", "spinal neuron", "glial inflammation", "neuropathic pain"]
+  },
+  {
+    "evidence_id": "E017",
+    "title": "TRPV1 sensitization in primary afferent neurons",
+    "text": "TRPV1 channels detect noxious heat and inflammatory signals in peripheral sensory neurons. TRPV1 sensitization contributes to pain hypersensitivity but is not primarily an evidence ranking example for microglial mechanisms.",
+    "keywords": ["TRPV1", "primary afferent", "sensitization", "pain hypersensitivity", "sensory neuron"]
+  },
+  {
+    "evidence_id": "E018",
+    "title": "AMPK activation promotes autophagy and may reduce inflammatory stress",
+    "text": "AMPK activation supports autophagy and metabolic homeostasis. In glial cells, AMPK related pathways may reduce inflammatory signaling and represent a possible molecular target for pain related neuroinflammation.",
+    "keywords": ["AMPK", "autophagy", "glial cells", "molecular target", "neuroinflammation"]
+  },
+  {
+    "evidence_id": "E019",
+    "title": "Clinical symptom scales quantify neuropathic pain burden",
+    "text": "Patient reported scales can quantify neuropathic pain symptoms and quality of life. Such scales are valuable for clinical research but are not mechanistic evidence about molecular targets.",
+    "keywords": ["clinical scale", "symptoms", "quality of life", "neuropathic pain", "clinical research"]
+  },
+  {
+    "evidence_id": "E020",
+    "title": "TLR4 activation supports microglial neuroimmune responses after injury",
+    "text": "Toll-like receptor 4 activation in microglia can promote inflammatory signaling after peripheral nerve injury. TLR4 pathways interact with neuron glia communication and central sensitization.",
+    "keywords": ["TLR4", "microglia", "nerve injury", "neuroimmune", "central sensitization"]
+  }
+]

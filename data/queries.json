@@ -1,0 +1,17 @@
+[
+  {
+    "query_id": "Q1",
+    "query_text": "What evidence links microglial activation to neuropathic pain maintenance through inflammatory cytokines?",
+    "relevant_evidence_ids": ["E001", "E002", "E006", "E011", "E016"]
+  },
+  {
+    "query_id": "Q2",
+    "query_text": "Which molecular targets may reduce neuropathic pain by modulating lysosomal dysfunction or autophagy in glial cells?",
+    "relevant_evidence_ids": ["E003", "E007", "E009", "E012", "E018"]
+  },
+  {
+    "query_id": "Q3",
+    "query_text": "How do chemokine signaling and neuron microglia interactions contribute to central sensitization after peripheral nerve injury?",
+    "relevant_evidence_ids": ["E004", "E005", "E008", "E014", "E020"]
+  }
+]
